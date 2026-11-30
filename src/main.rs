@@ -10,10 +10,13 @@ use std::env;
 use std::path::PathBuf;
 use std::process::{exit, Command};
 
-const CANDIDATES: &[&str] = &["ardour","lmms","audacity","carla"];
+const CANDIDATES: &[&str] = &["ardour", "lmms", "audacity", "carla"];
 
 #[derive(Parser)]
-#[command(name = "sigmaos-craft-sound", about = "Craft audio production for SigmaOS")]
+#[command(
+    name = "sigmaos-craft-sound",
+    about = "Craft audio production for SigmaOS"
+)]
 struct Cli {
     #[command(subcommand)]
     cmd: Commands,
@@ -60,7 +63,10 @@ fn main() {
         Commands::Status => match pick(None) {
             Some(p) => println!("sigmaos-craft-sound: ready — using {}", p.display()),
             None => {
-                eprintln!("sigmaos-craft-sound: no backing application found; install one of: {}", CANDIDATES.join(", "));
+                eprintln!(
+                    "sigmaos-craft-sound: no backing application found; install one of: {}",
+                    CANDIDATES.join(", ")
+                );
                 exit(1);
             }
         },
