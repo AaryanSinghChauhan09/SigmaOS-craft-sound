@@ -1,6 +1,6 @@
 ---
 name: sigmaos-craft-sound-maintenance
-description: Maintain SigmaOS-craft-sound (system): Craft digital audio workstation for SigmaOS
+description: "Maintain SigmaOS-craft-sound (system): Craft digital audio workstation for SigmaOS"
 ---
 
 # SigmaOS-craft-sound Maintenance & Parity Skill
