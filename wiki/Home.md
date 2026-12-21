@@ -4,7 +4,7 @@ Craft digital audio workstation for SigmaOS
 
 ## Overview
 
-`SigmaOS-craft-sound` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-craft-sound` — Craft digital audio workstation for SigmaOS. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, tested code, and SigmaOS identity only.
 
