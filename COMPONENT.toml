@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-craft-sound"
 version = "0.1.0"
-category = "craft"
+category = "Device Drivers"
 description = "Craft digital audio workstation for SigmaOS"
 language = "rust"
 license = "GPL-3.0-or-later"
